@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpeechSmith — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 5rem;
+    color: #241d0f; background: #fffdf7;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2e8d6; background: #17130a; }
+    td, th { border-color: #55462a !important; }
+    code { background: #2c2415 !important; }
+  }
+  h1 { font-size: 1.9rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.25rem; margin-top: 2.25rem; }
+  .updated { color: #857a63; font-size: .9rem; margin-top: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+  th, td { border: 1px solid #ded0b2; padding: .55rem .7rem; text-align: left; vertical-align: top; }
+  th { background: rgba(180,140,60,.16); }
+  code { background: #f6eeda; padding: .1rem .35rem; border-radius: .25rem; font-size: .9em; }
+  .callout { border-left: 4px solid #c08a1e; padding: .75rem 1rem; background: rgba(192,138,30,.10); margin: 1.5rem 0; }
+  footer { margin-top: 3rem; font-size: .9rem; color: #857a63; }
+  a { color: #8a6209; }
+  @media (prefers-color-scheme: dark) { a { color: #f0c469; } }
+</style>
+</head>
+<body>
+
+<h1>SpeechSmith — Privacy Policy</h1>
+<p class="updated">Last updated: 30 July 2026 · Effective: on first publication</p>
+
+<p>
+  SpeechSmith is published by <strong>Sycamore Hill Studios</strong>. This policy explains
+  exactly what the app collects, why, and how to remove it. It describes the app as
+  built — not a generic template.
+</p>
+
+<div class="callout">
+  <strong>The short version.</strong> There is no account and no sign-up. We do not ask
+  for your name, email, or phone number. We do not use advertising, analytics, or
+  tracking SDKs. Your saved speeches live on your phone and are never uploaded. What you
+  type — names, stories, the things you asked us to avoid — is sent to our server to
+  write the speech and is never written into our logs; if your plan includes revisions, a
+  copy is held for <strong>at most 24 hours</strong> so a revision can be written, and for
+  nothing else.
+</div>
+
+<h2>1. What we collect</h2>
+
+<table>
+  <tr><th>Data</th><th>Why</th><th>How long we keep it</th></tr>
+  <tr>
+    <td><strong>A random device identifier</strong><br>A randomly generated UUID created on first launch.</td>
+    <td>To count your daily free usage and to remember whether you have a subscription. It is not your device's hardware ID, advertising ID, or any other identifier that follows you between apps.</td>
+    <td>Until you delete your data or uninstall the app.</td>
+  </tr>
+  <tr>
+    <td><strong>What you type into the form</strong><br>The occasion, your name, your relationship to the person, their name, your two to five stories, the tone and length you picked, and anything you asked the speech to avoid.</td>
+    <td>Sent to our server, which passes it to Microsoft Azure OpenAI to write the speech.</td>
+    <td>
+      <strong>Never written into our logs.</strong> This material is treated as sensitive
+      in code — family stories, private jokes and eulogies are personal regardless of who
+      is reading them. Our logging records only the app, the task, how many units it
+      cost, how many characters came back, and a random content id — never what you typed
+      and never the speech, and not even a truncated excerpt.
+      <br><br>
+      <strong>At most 24 hours, and only on a plan with revisions.</strong> If your plan
+      includes them, the server keeps your intake and the speech it produced so a
+      revision can be written from exactly the same facts. That copy expires 24 hours
+      after it is written and is not read again afterwards. On the free tier this copy is
+      never written at all.
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Your saved speeches</strong><br>The speech text plus the intake it was written from, so you can reuse it as a starting point.</td>
+    <td>So the library can show your speeches and rebuild the form.</td>
+    <td><strong>On your device only.</strong> Saved speeches are never uploaded. They are removed when you delete a speech, delete your data, or uninstall the app.</td>
+  </tr>
+  <tr>
+    <td><strong>Subscription status</strong><br>Whether your subscription is active, in a trial, or lapsed, and when it expires.</td>
+    <td>To unlock paid features. Verified directly with Google Play.</td>
+    <td>Until you delete your data or the subscription record expires.</td>
+  </tr>
+  <tr>
+    <td><strong>Usage counts</strong><br>How many speeches and revisions you have generated today.</td>
+    <td>To enforce the free daily allowance.</td>
+    <td>Rolling daily counters; removed when you delete your data.</td>
+  </tr>
+  <tr>
+    <td><strong>Content reports</strong><br>If you report a speech: the reason, an optional comment, and the random id of the reported content.</td>
+    <td>To review and improve safety filtering. Required by Google Play's AI-generated content policy.</td>
+    <td>Kept while we review and act on them. The report does not include your stories — only the random id of the generation, the reason you chose, and anything you chose to type.</td>
+  </tr>
+</table>
+
+<h2>2. What we do <em>not</em> collect</h2>
+<ul>
+  <li>No email address, phone number, or postal address. The names you type are used to write the speech and are not treated as an account or matched to anyone.</li>
+  <li>No contacts, photos, camera, microphone, or location access. The app requests two permissions in total: internet access, and the one Google Play Billing needs to talk to the Play Store app.</li>
+  <li>No advertising identifier. There are no ads in SpeechSmith.</li>
+  <li>No third-party analytics or crash-reporting SDK. There is no Firebase Analytics, no Sentry, no Crashlytics, and no third-party tracker in this app.</li>
+  <li>No payment details. Google Play processes all payments; we never see your card.</li>
+  <li>No profile of you or of the person you are speaking about, and nothing you type is used to train an AI model.</li>
+</ul>
+
+<h2>3. AI-generated content</h2>
+<p>
+  Speeches are generated by an artificial intelligence model (Microsoft Azure OpenAI).
+  Output is produced automatically and is not reviewed by a person before you see it. It
+  may occasionally be inaccurate, odd, or not to your taste — read yours through before
+  you deliver it. Every speech has a <strong>Report</strong> button; reports are reviewed
+  and used to improve filtering.
+</p>
+<p>
+  SpeechSmith is built for speeches given with the honoree's dignity intact. Our server
+  refuses requests to humiliate someone or to write for a deception, keeps humour on
+  shared memories rather than a person's appearance, family or identity, and writes
+  eulogies in a warm and dignified register unless you say gentle humour would be
+  welcome.
+</p>
+
+<h2>4. Who processes your data</h2>
+<ul>
+  <li>
+    <strong>Microsoft Azure</strong> (including Azure OpenAI) — hosts our server and
+    writes the speeches. Data is processed in the United States (East US 2). Azure
+    OpenAI does not use this content to train its models.
+  </li>
+  <li>
+    <strong>Google Play</strong> — processes payments and tells us whether your
+    subscription is valid. See Google's own privacy policy for how they handle it.
+  </li>
+</ul>
+<p>We do not sell your data, and we do not share it for advertising.</p>
+
+<h2>5. Deleting your data</h2>
+<p>
+  Open <strong>Settings → Delete my data</strong> in the app. This removes the daily
+  usage counters and the subscription record held for your device on our server, and
+  wipes your saved speeches and the saved entitlement from the phone. It takes effect
+  immediately.
+</p>
+<p>
+  The 24-hour revision copy described above is not part of any profile and is never read
+  after it expires; because it is keyed to a specific speech, it stops being usable once
+  the 24 hours pass.
+</p>
+<p>
+  Deleting your data does <em>not</em> cancel a subscription — subscriptions are managed
+  by Google Play. To cancel, use <strong>Settings → Manage subscription</strong>, or the
+  Subscriptions section of the Play Store app.
+</p>
+<p>
+  You can also email <a href="mailto:sycamorehillstudios@outlook.com">sycamorehillstudios@outlook.com</a>
+  and we will delete anything associated with your device.
+</p>
+
+<h2>6. Writing about other people</h2>
+<p>
+  A speech is about someone else, so what you type will usually include their name and
+  stories about them. Please only enter what you would be comfortable saying out loud in
+  front of them — which, given you are about to, is the right test. We do not use those
+  details for anything except writing and revising the speech you asked for, we never
+  build a record of the person, and nothing about them is retained beyond the 24-hour
+  window described above.
+</p>
+
+<h2>7. Children</h2>
+<p>
+  SpeechSmith is <strong>not directed to children</strong>. It is intended for an adult
+  audience and is not part of Google Play's Designed for Families programme. We do not
+  knowingly collect data from children under 13. If you believe a child has used the app,
+  contact us and we will remove the associated data.
+</p>
+
+<h2>8. Your rights</h2>
+<p>
+  Depending on where you live (for example under the UK GDPR, EU GDPR, or the CCPA),
+  you may have the right to access, correct, export, or delete your data, and to object
+  to certain processing. Because we hold no account and no contact details, the fastest
+  route is the in-app deletion above. For anything else, email us — we respond to
+  verified requests within 30 days.
+</p>
+<p>
+  Legal basis, where the GDPR applies: we process this data to perform the contract you
+  enter when you use the app (delivering speeches and honouring your subscription), and
+  on the basis of our legitimate interest in preventing abuse and controlling cost.
+</p>
+
+<h2>9. Security</h2>
+<p>
+  All traffic between the app and our server uses HTTPS. Our server holds no API keys for
+  the AI services; it authenticates using managed workload identity, and key-based access
+  to storage is disabled entirely. On the phone, the app is configured so its data —
+  including your saved speeches — is excluded from cloud backup and device-to-device
+  transfer.
+</p>
+
+<h2>10. Changes</h2>
+<p>
+  If this policy changes materially, we will update the date at the top and, where the
+  change affects how your data is used, surface a notice in the app. The 24-hour figure
+  above is a commitment, not a description of current settings: changing it is a change
+  to this policy.
+</p>
+
+<footer>
+  <p>
+    <strong>Sycamore Hill Studios</strong><br>
+    Contact: <a href="mailto:sycamorehillstudios@outlook.com">sycamorehillstudios@outlook.com</a>
+  </p>
+</footer>
+
+</body>
+</html>
